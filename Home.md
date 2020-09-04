@@ -9,13 +9,3 @@ Welcome to the dragonfly-schema Wiki, with an overview on the Dragonfly Model sc
 **[1.2 Extending the Model Schema](https://github.com/ladybug-tools/dragonfly-schema/wiki/1.2-Extending-the-Model-Schema)**
 
 **[1.3 Relationship to Honeybee-schema](https://github.com/ladybug-tools/dragonfly-schema/wiki/1.3-Relationship-to-Honeybee-schema)**
-
-# 2. Geometry Objects
-
-**[2.1 Room2D Schema](https://github.com/ladybug-tools/dragonfly-schema/wiki/2.1-Room2D-Schema)**
-
-**[2.2 Story Schema](https://github.com/ladybug-tools/dragonfly-schema/wiki/2.2-Story-Schema)**
-
-**[2.3 Building Schema](https://github.com/ladybug-tools/dragonfly-schema/wiki/2.3-Building-Schema)**
-
-**[2.4 ContextShade Schema](https://github.com/ladybug-tools/dragonfly-schema/wiki/2.4-ContextShade-Schema)**
