@@ -35,8 +35,7 @@ Yet another advantage is that such abstracted Dragonfly models can be easier to 
 
 Operations like removing windows from alleyways and processing parti walls in urban areas also become mush easier.
 
-![Process Alleys](https://github.com/user-attachments/assets/a1b632dd-ea05-4d05-9ba2-993e19a07e0e)
-
+![process alleys](https://github.com/user-attachments/assets/b9a85903-5380-4ab9-a394-7d0304c8b292)
 
 ## Limitations of Dragonfly's Abstraction
 
