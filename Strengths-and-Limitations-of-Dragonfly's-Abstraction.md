@@ -10,7 +10,7 @@ Perhaps the most obvious advantage of abstracting building geometry is that the 
 
 When large models can take hours to simulate, it's useful to trade accuracy for simulation speed, particularly for initial test simulations. `Story` Multipliers in Dragonfly schema make it possible to delay this decision to trade until the moment of simulation process. So the same model can be used to represent different levels of detail depending on whether multipliers are used or not or floors are separated for roof/ground boundary conditions.
 
-![Dragonfly Levels of Detail](https://github.com/user-attachments/assets/86a816a4-45d5-47b0-b2d1-83d1cdbd7b66)
+![Dragonfly Levels of Detail](https://github.com/user-attachments/assets/939009db-88b2-4534-870d-8eb7283bae2c)
 
 Dragonfly also optionally supports the generation of plenum spaces if floor or ceiling heights of `Room2Ds` differ from that of their parent `Story`. This gives another "speed vs. accuracy" lever that can be pulled or not immediately before simulation:
 [![Dragonfly Model plenum spaces](https://user-images.githubusercontent.com/5567574/92290909-027e3080-eee4-11ea-9486-89a87dc9ef1a.png)](https://user-images.githubusercontent.com/5567574/92290909-027e3080-eee4-11ea-9486-89a87dc9ef1a.png)
@@ -25,7 +25,6 @@ One of the biggest strengths of representing building geometry as 2D extrusions 
 
 Another advantage of having building geometry represented in 2D formats is that Dragonfly Models can be easily exported to 2D formats that are common in the building industry. For example, Dragonfly models can be exported to geoJSON format with ease since all of the geometry is already in a 2D format (see below). It's also easier to produce visualizations of floor plans (eg. grids of daylight results) when the starting geometry is in 2D. Equivalent operations for Honeybee models would involve a lot more work and would likely be more prone to errors.
 
-**A Dragonfly Model and it's geoJSON Export**
 ![Export to GeoJSON](https://github.com/user-attachments/assets/e7116710-872e-4b2d-928d-b187f371060f)
 
 ### Ease of Edibility
