@@ -17,7 +17,7 @@ Dragonfly also optionally supports the generation of plenum spaces if floor or c
 
 ### Creation from Different Geometry Formats
 
-One of the biggest strengths of representing building geometry as 2D extrusions grouped into `Stories` and `Buildings` is the ease of generating Model geometry for a wide variety of different geometry sources. The [classmethods on the Dragonfly `Building` object](https://www.ladybug.tools/dragonfly-core/docs/dragonfly.building.html) make it straightforward to generate models from building footprints, solid building massing, and detailed floor plans.
+One of the biggest strengths of representing building geometry as 2D extrusions grouped into `Stories` and `Buildings` is the ease of generating Model geometry for a wide variety of different geometry sources. The [classmethods](https://www.ladybug.tools/dragonfly-core/docs/dragonfly.building.html) on the Dragonfly `Building` object make it straightforward to generate models from building footprints, solid building massing, and detailed floor plans.
 
 ![Dragonfly Geometry Sources](https://github.com/user-attachments/assets/16779ce0-a7b0-45eb-958a-de20e27abc17)
 
