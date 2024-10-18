@@ -10,4 +10,4 @@ Welcome to the dragonfly-schema Wiki, with an overview on the Dragonfly Model sc
 
 **[1.3 Relationship to Honeybee-schema](https://github.com/ladybug-tools/dragonfly-schema/wiki/1.3-Relationship-to-Honeybee-schema)**
 
-**[1.4 Strengths and Limitations of Dragonfly's Abstraction](https://github.com/ladybug-tools/dragonfly-schema/wiki/1.4-Strengths-and-Limitations-of-Dragonfly's-Abstraction)
+**[1.4 Strengths and Limitations of Dragonfly's Abstraction](https://github.com/ladybug-tools/dragonfly-schema/wiki/1.4-Strengths-and-Limitations-of-Dragonfly's-Abstraction)**
