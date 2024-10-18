@@ -29,16 +29,20 @@ Another advantage of having building geometry represented in 2D formats is that 
 
 ### Ease of Edibility
 
-Yet another advantage is that such abstracted Dragonfly models can be easier to edit, enabling large changes like the deletion, replacement or addition of entire `Stories` or `Buildings`.  Operations like changing the window ratio of a Dragonfly Model are also much easier to perform than an equivalent operation in Honeybee. In this sense, Dragonfly Models evade some of the negative effects of "The Law of Design Inertia" where "the more detail that is put into the model, the more [human] energy is needed to edit it."  By keeping the information needed to describe the model to a minimum, it can more easily accommodate changes in design and the testing of new design strategies. Another example of using the 2D representation to make quick edits is that straight skeleton operations can be performed quickly yield geometry with core + perimeter zoning:
+Yet another advantage is that such abstracted Dragonfly models can be easier to edit, enabling large changes like the deletion, replacement or addition of entire `Stories` or `Buildings`.  Operations like changing the window ratio of a Dragonfly Model are also much easier to perform than an equivalent operation in Honeybee. In this sense, Dragonfly Models evade some of the negative effects of "The Law of Design Inertia" where "the more detail that is put into the model, the more [human] energy is needed to edit it."  By keeping the information needed to describe the model to a minimum, the model can more easily accommodate changes in design and the testing of new design strategies. Another example of using the 2D representation to make quick edits is that straight skeleton operations can be performed quickly yield geometry with core + perimeter zoning:
+
 [![Dragonfly Model core + perimeter zoning](https://user-images.githubusercontent.com/5567574/92290926-11fd7980-eee4-11ea-8a52-8eb61ffec8bc.png)](https://user-images.githubusercontent.com/5567574/92290926-11fd7980-eee4-11ea-8a52-8eb61ffec8bc.png)
+
+Operations like removing windows from alleyways and processing parti walls in urban areas also become mush easier.
+
+![Process Alleys](https://github.com/user-attachments/assets/a1b632dd-ea05-4d05-9ba2-993e19a07e0e)
 
 
 ## Limitations of Dragonfly's Abstraction
 
-However, all of this can come with significant limitations that are perhaps best summarized with the following depiction of a detailed BIM model in Dragonfly and Honeybee formats:
+With all of the strengths of Dragonfly's 2D abstraction, there are some important limitations to consider, which can tip the scales towards favoring detailed 3D Honeybee `Room` geometry over Dragonfly's `Room2D` geometry. Granted, Dragonfly Buildings can have 3D Honeybee `Rooms` assigned to them (in addition to representing other parts of the building with `Room2Ds`). This means that using Honeybee `Rooms` to represent certain parts of model geometry does not necessitate leaving the Dragonfly schema altogether. However, if a certain geometry condition that Dragonfly does not easily accommodate occurs multiple times over a building, it may just be easier to work entirely within Honeybee. 
 
-[![Sample Model in Dragonfly and Honeybee](https://user-images.githubusercontent.com/5567574/92287623-479c6580-eed8-11ea-999c-dcabc63f59d1.png)](https://user-images.githubusercontent.com/5567574/92287623-479c6580-eed8-11ea-999c-dcabc63f59d1.png)
+It is recommended that modelers use Honeybee Rooms for the following types of conditions that can occur within Buildings:
 
-While the Dragonfly representation of this model might be suitable for simple annual energy analysis or the sizing of HVAC systems (assuming the total amount of glazing and the room volumes match), there are many types of studies where such a representation would not be appropriate.  For example, an annual daylight study or a detailed thermal comfort mapping study would require the explicit representation of the gabled roof and individual windows in order to be accurate.
-
-In this respect, Dragonfly models are not intended to be used for all types of buildings and types of studies. Instead, they aim to make use of the most common features of contemporary buildings (eg. extruded floor plates, repeating window patterns, etc.) to make the majority of cases easier to model and edit.
+* **Sloped Floors** - Dragonfly's assumption of that `Room2Ds` are extruded floor plates means that `Room2Ds` cannot be used to represent any case where floors are sloped. There is full support for sloped roofs through Dragonfly's `RoofSpecification` object but sloped floors are currently unsupported.
+* **Curvy Geometry and Domes** - While domes are technically model-able through the Dragonfly `RoofSpecification`, they require so many Faces that it's often worthwhile to model them in a Honeybee `Room` format instead of Dragonfly `Room2D`. When roof geometry becomes so curvy that the definition of wall vs. roof is blurred, it is strongly recommended that Honeybee used.
